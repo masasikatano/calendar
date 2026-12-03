@@ -2,5 +2,9 @@
   {
     "month": "2026-11",
     "file": "events-2026-11.json"
+  },
+  {
+    "month": "2026-12",
+    "file": "events-2026-12.json"
   }
 ]

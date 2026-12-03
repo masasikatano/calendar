@@ -1,0 +1,20 @@
+{
+  "asOf": "2026-12-04",
+  "month": "2026-12",
+  "note": "月初時点の対象リスト。2026年12月分以降はIT上位50社に代えて注目4社（AVGO・MU・AMD・ANT）の固定リストを用いる。monthsは平常の決算発表月（暦月）。thisMonthは今月の扱いで、confirmed=確定、unconfirmed=未確定、estimated=推定、watch=今月候補、none=対象外。ANTは11月上場直後のため平常月は未定。",
+  "mag7": [
+    {"ticker": "GOOGL", "name": "Alphabet", "months": [1, 4, 7, 10], "thisMonth": "none"},
+    {"ticker": "AAPL", "name": "Apple", "months": [1, 4, 7, 10], "thisMonth": "none"},
+    {"ticker": "META", "name": "Meta", "months": [1, 4, 7, 10], "thisMonth": "none"},
+    {"ticker": "AMZN", "name": "Amazon", "months": [1, 4, 7, 10], "thisMonth": "none"},
+    {"ticker": "MSFT", "name": "Microsoft", "months": [1, 4, 7, 10], "thisMonth": "none"},
+    {"ticker": "TSLA", "name": "Tesla", "months": [1, 4, 7, 10], "thisMonth": "none"},
+    {"ticker": "NVDA", "name": "NVIDIA", "months": [2, 5, 8, 11], "thisMonth": "none"}
+  ],
+  "itTop50": [
+    {"ticker": "AVGO", "name": "Broadcom", "months": [12, 3, 6, 9], "thisMonth": "confirmed"},
+    {"ticker": "MU", "name": "Micron", "months": [9, 12, 3, 6], "thisMonth": "confirmed"},
+    {"ticker": "AMD", "name": "AMD", "months": [1, 4, 7, 10], "thisMonth": "none"},
+    {"ticker": "ANT", "name": "Anthropic", "months": [], "thisMonth": "none"}
+  ]
+}

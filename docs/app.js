@@ -218,7 +218,7 @@
       badge.textContent = mag7[item.ticker] ? "●" : "—";
       tr.appendChild(badge);
       var months = document.createElement("td");
-      months.textContent = item.months.join("・") + "月";
+      months.textContent = item.months.length ? item.months.join("・") + "月" : "未定";
       tr.appendChild(months);
       var status = document.createElement("td");
       status.textContent = UNIVERSE_STATUS[item.thisMonth] || item.thisMonth;
