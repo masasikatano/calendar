@@ -8,8 +8,8 @@
 - `docs/app.js`: 月データを `fetch` してレンダリング。見出しの月は月ファイルの `month` から動的生成。
 - `docs/months.json`: 公開月の一覧。末尾が既定月。月追加時に追記する。
 - `docs/events-YYYY-MM.json`: 月ごとのイベントデータ。
-- `docs/universe-YYYY-MM.json`: 対象銘柄リスト（Mag7＋GICS情報技術セクター時価総額上位50社）。
-- `spec.md`: 仕様の正本。データ形式・収録ルールはここに従う。
+- `docs/universe-YYYY-MM.json`: 対象銘柄リスト（Mag7＋GICS情報技術セクター時価総額上位50社。2026年12月分以降は注目4社 AVGO・MU・AMD・ANT の固定リスト）。
+- `architecture.md` の「仕様」節: 仕様の正本。データ形式・収録ルールはここに従う。
 - `README.md`: 使い方と skill による更新手順。
 
 ## 作業上のルール

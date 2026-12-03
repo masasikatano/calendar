@@ -25,7 +25,7 @@ GitHub Pages で公開する場合は、`main` ブランチの `/docs` を指定
 
 ## 仕様と更新手順
 
-- 画面構成・データ形式・収録ルールは [spec.md](spec.md) が正本です。
+- 画面構成・データ形式・収録ルールは [architecture.md](architecture.md) の「仕様」節が正本です。
 - 月データの更新手順はプロジェクト用の skill `.agents/skills/calendar-update/` にまとめています。skill の範囲はデータ更新のみで、見た目の変更や月切替の実装は含みません。
 
 ## 既存月を更新する（skill の使い方）
@@ -49,9 +49,9 @@ skill は以下を行います。
 例えば「2026年12月分を作成して」と依頼すると、skill は以下を行います。
 
 1. 前月ファイルを複写して `docs/events-YYYY-MM.json` の雛形を作る
-2. spec.md §4 の4枠（定期枠・不定期枠・変動枠・未確定枠）に従い、その月の対象イベントを一次情報で確認して入れる
+2. `architecture.md`「仕様」の4枠（定期枠・不定期枠・変動枠・未確定枠）に従い、その月の対象イベントを一次情報で確認して入れる
 3. 定期枠は発生ルールに従う（ISM製造業＝毎月第1営業日、雇用統計＝第1金曜、CPI＝10〜13日前後、FOMC議事要旨＝会合から約3週間後、OPEX＝第3金曜、季節の休場・早期終了＝NYSE 休日カレンダー）
 4. `docs/months.json` の末尾に `{ "month": "YYYY-MM", "file": "events-YYYY-MM.json" }` を追記（末尾が既定月になる）
-5. `docs/universe-YYYY-MM.json` を月初時点の GICS 情報技術セクター時価総額上位50社で更新
+5. `docs/universe-YYYY-MM.json` を更新（2026年12月分以降は注目4社 AVGO・MU・AMD・ANT の固定リスト。それ以前は月初時点の GICS 情報技術セクター時価総額上位50社）
 
 作成後は `cd docs && python3 -m http.server 8080` で `http://127.0.0.1:8080/?month=YYYY-MM` を開き、グリッド・未確定カード・詳細モーダルを目視確認してください。GitHub Pages への反映は `main` ブランチにコミット・プッシュすると配信されます。

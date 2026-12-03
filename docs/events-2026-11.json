@@ -147,6 +147,22 @@
       "sourceName": "CDW（決算発表日の告知）"
     },
     {
+      "id": "ism-services-2026-11",
+      "jstDate": "2026-11-05",
+      "jstTime": "00:00",
+      "usMarketDate": "2026-11-04",
+      "etTime": "10:00",
+      "name": "米国 ISM 非製造業景気指数",
+      "shortName": "ISM非製造業",
+      "category": "macro",
+      "consensus": "10月分は54.5で、9月分から低下し、市場予想をやや下回った。ISMは11月4日10:00（東部時間）に公表した。",
+      "upside": "総合指数が予想と50を上回ると、サービス消費の堅さとしてS&P500が買われやすい。",
+      "downside": "予想を下回り50割れだと、発表後の時間帯にS&P500が売られやすい。",
+      "swing": "総合より価格・雇用の内訳が金利見通しに響くため、同日の決算と切り分けて見る。",
+      "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "sourceName": "Institute for Supply Management"
+    },
+    {
       "id": "arm-earnings-2026q2",
       "jstDate": "2026-11-05",
       "jstTime": "07:00",
