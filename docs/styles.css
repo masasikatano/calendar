@@ -9,6 +9,7 @@
   --macro: #58a6ff;
   --politics: #d2a8ff;
   --market: #d29922;
+  --japan: #f778ba;
   --ipo: #ff7b72;
   --selected: #244060;
 }
@@ -75,6 +76,7 @@ body {
 .dot.macro { background: var(--macro); }
 .dot.politics { background: var(--politics); }
 .dot.market { background: var(--market); }
+.dot.japan { background: var(--japan); }
 .dot.ipo { background: var(--ipo); }
 
 .unconfirmed {

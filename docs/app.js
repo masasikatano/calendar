@@ -4,6 +4,7 @@
     ["macro", "経済指標"],
     ["politics", "政治・選挙"],
     ["market", "市場・取引時間"],
+    ["japan", "日本市場"],
     ["ipo", "IPO（新規上場）"]
   ];
 
@@ -312,7 +313,7 @@
         button.appendChild(head);
         var names = document.createElement("div");
         names.className = "cell-events";
-        var CATEGORY_ORDER = { politics: 0, macro: 1, earnings: 2, market: 3, ipo: 4 };
+        var CATEGORY_ORDER = { politics: 0, macro: 1, earnings: 2, market: 3, japan: 4, ipo: 5 };
         var ordered = dayEvents.slice().sort(function (a, b) {
           return (CATEGORY_ORDER[a.category] ?? 9) - (CATEGORY_ORDER[b.category] ?? 9);
         });

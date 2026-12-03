@@ -1,0 +1,103 @@
+{
+  "asOf": "2026-12-04",
+  "timezone": "Asia/Tokyo",
+  "month": "2026-12",
+  "unconfirmed": [
+    {
+      "id": "huang-house-intel-classified-2026-12",
+      "name": "フアン氏への機密聴取（下院情報特別委）",
+      "window": "2026年12月9日",
+      "confirmed": false,
+      "category": "politics",
+      "consensus": "未発表。クロフォード委員長が12月2日付書簡で12月9日の機密聴取への出席を要請した段階で、フアン氏が応じるかは確定していない。",
+      "upside": "開催されて疑惑が後退すれば、半導体株の買いでS&P500が支えられやすい。",
+      "downside": "開催されて新たな疑念が出れば、半導体株売りでS&P500が押されやすい。",
+      "swing": "非公開のため内容は報道待ちで、当日の方向には乗らない。",
+      "sourceUrl": "https://intelligence.house.gov/2026/12/02/crawford-requests-nvidias-jensen-huang-appear-for-classified-hearing-before-house-intel-committee/",
+      "sourceName": "下院情報特別委員会"
+    }
+  ],
+  "events": [
+    {
+      "id": "us-235-trading-start-2026-12",
+      "jstDate": "2026-12-07",
+      "jstTime": "11:00",
+      "usMarketDate": "2026-12-06",
+      "etTime": "21:00",
+      "name": "米国株23時間取引の開始",
+      "shortName": "23時間取引",
+      "category": "market",
+      "consensus": "未発表。Nasdaqは12月6日21:00（東部時間）から米国株の取引時間を23時間・週5日に拡大する。NYSE Arcaも同日から対応する。",
+      "upside": "アジア時間の取引参加が広がれば、時間外の値動きが翌日の通常取引に素直に引き継がれやすい。",
+      "downside": "夜間の薄商いで振らされると、通常取引の寄り付きがギャップで荒れやすい。",
+      "swing": "初週は流動性と値幅を見極める期間と割り切り、方向には乗らない。",
+      "sourceUrl": "https://www.nasdaq.com/23-5-trading",
+      "sourceName": "Nasdaq"
+    },
+    {
+      "id": "us-retail-sales-2026-11",
+      "jstDate": "2026-12-16",
+      "jstTime": "22:30",
+      "usMarketDate": "2026-12-16",
+      "etTime": "08:30",
+      "name": "米国 小売売上高",
+      "shortName": "小売売上高",
+      "category": "macro",
+      "consensus": "未発表。国勢調査局は11月分を12月16日8:30（東部時間）に公表する予定で、年末商戦序盤の個人消費を映す。",
+      "upside": "予想を上回ると、年末商戦への期待でS&P500が買われやすい。",
+      "downside": "予想を下回ると、消費鈍化の懸念でS&P500が売られやすい。",
+      "swing": "ブラックフライデー後の消費の勢いが続くかを、翌日の値動きで確認する。",
+      "sourceUrl": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "sourceName": "U.S. Census Bureau"
+    },
+    {
+      "id": "lutnick-senate-banking-2026-12-17",
+      "jstDate": "2026-12-18",
+      "jstTime": null,
+      "usMarketDate": "2026-12-17",
+      "etTime": null,
+      "name": "ラトニック商務長官の上院銀行委証言",
+      "shortName": "ラトニック証言",
+      "category": "politics",
+      "estimated": true,
+      "consensus": "未発表。米東部時間12月17日に上院銀行委員会で宣誓付き聴取の予定と報じられている。時刻と公開形式（公開・非公開）は流動的で、日本時間では18日になる見込み。",
+      "upside": "輸出管理の見通しが明確になれば、半導体株の不確実性後退でS&P500が買われやすい。",
+      "downside": "対中規制の強化姿勢が示されれば、半導体株売りでS&P500が押されやすい。",
+      "swing": "証言内容より議事録や報道の確定後に方向を見る。",
+      "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+      "sourceName": "NPR"
+    },
+    {
+      "id": "us-pce-2026-11",
+      "jstDate": "2026-12-23",
+      "jstTime": "22:30",
+      "usMarketDate": "2026-12-23",
+      "etTime": "08:30",
+      "name": "米国 PCEデフレーター",
+      "shortName": "PCE",
+      "category": "macro",
+      "consensus": "未発表。BEAは11月分の個人所得・支出（PCE含む）を12月23日8:30（東部時間）に公表する予定である。",
+      "upside": "物価の伸びが予想を下回ると、利下げ期待でS&P500が買われやすい。",
+      "downside": "物価の伸びが予想を上回ると、利下げ後退の懸念でS&P500が売られやすい。",
+      "swing": "コアの伸びが鈍化しているかを、総合と切り分けて見る。",
+      "sourceUrl": "https://www.bea.gov/news/schedule",
+      "sourceName": "U.S. Bureau of Economic Analysis (BEA)"
+    },
+    {
+      "id": "jpx-holiday-2026-12-31",
+      "jstDate": "2026-12-31",
+      "jstTime": null,
+      "usMarketDate": "2026-12-31",
+      "etTime": null,
+      "name": "日本市場休場（年末休業日）",
+      "shortName": "日本休場",
+      "category": "japan",
+      "consensus": "未発表。JPXの休業日一覧では2026年12月31日（木）は休業日で、前日の12月30日（水）が大納会（年内最終取引日）である。",
+      "upside": "米国市場は通常取引のため、日本休場だけを理由にS&P500が買われることはない。",
+      "downside": "日本市場が休場のため、日本株を組み入れたETFの出来高が細りやすい。",
+      "swing": "米国市場の通常取引として扱い、日本株の持越判断は大納会の引けで区切る。",
+      "sourceUrl": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
+      "sourceName": "日本取引所グループ（営業時間・休業日一覧）"
+    }
+  ]
+}
