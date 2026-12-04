@@ -51,6 +51,22 @@
       "sourceName": "Nasdaq"
     },
     {
+      "id": "fomc-2026-12",
+      "jstDate": "2026-12-10",
+      "jstTime": "04:00",
+      "usMarketDate": "2026-12-09",
+      "etTime": "14:00",
+      "name": "FOMC政策決定・SEP・議長会見",
+      "shortName": "FOMC",
+      "category": "macro",
+      "consensus": "未発表。12月8–9日の定例会合後に声明・SEP（ドットプロット含む）を公表し、議長が14:30（東部時間）から会見する。議長自身は6月・9月に続きドット不提出とみられる。",
+      "upside": "利上げ幅やSEPの金利見通しが想定より穏やかなら、金融引き締め懸念の後退でS&P500が買われやすい。",
+      "downside": "利上げ幅やSEPの金利見通しが想定より厳しければ、引き締め長期化の懸念でS&P500が売られやすい。",
+      "swing": "声明・SEP・会見の方向がそろった場合のみ持ち越し、食い違えば翌日の値動きで確認する。",
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "sourceName": "連邦準備制度"
+    },
+    {
       "id": "avgo-earnings-fy26q4",
       "jstDate": "2026-12-10",
       "jstTime": "07:00",
