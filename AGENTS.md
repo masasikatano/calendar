@@ -30,4 +30,4 @@ cd docs && python3 -m http.server 8080
 
 ## リリース
 
-リモート操作（push、GitHub Pages 有効化）は利用者の作業。こちらはローカルでコミットまで。
+データ更新の push はエージェントが行う。push 前に検証（JSON の構文と `month`・`months.json` の整合性）を通し、push 後にリモートを読み戻して変更の一致を確認する。GitHub Pages の有効化のみ利用者の作業とする。
