@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -19,6 +19,38 @@
   ],
   "events": [
     {
+      "id": "ism-manufacturing-2026-12",
+      "jstDate": "2026-12-02",
+      "jstTime": "00:00",
+      "usMarketDate": "2026-12-01",
+      "etTime": "10:00",
+      "name": "米国 ISM 製造業景気指数",
+      "shortName": "ISM製造業",
+      "category": "macro",
+      "consensus": "11月分は55.4で、10月分の55.5からほぼ横ばいとなり、市場予想の55.0を上回った。ISMは12月1日10:00（東部時間）に公表した。",
+      "upside": "総合指数が予想と50を上回ると、景気敏感株買いでS&P500がプラス圏を広げやすい。",
+      "downside": "予想を下回り50割れだと、発表後の時間帯にS&P500が売られやすい。",
+      "swing": "50近辺での予想差に注目し、価格と雇用の内訳をあわせて見る。",
+      "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "sourceName": "Institute for Supply Management"
+    },
+    {
+      "id": "ism-services-2026-12",
+      "jstDate": "2026-12-04",
+      "jstTime": "00:00",
+      "usMarketDate": "2026-12-03",
+      "etTime": "10:00",
+      "name": "米国 ISM 非製造業景気指数",
+      "shortName": "ISM非製造業",
+      "category": "macro",
+      "consensus": "11月分は55.8で、10月分の54.5から上昇し、市場予想の54.5を上回った。ISMは12月3日10:00（東部時間）に公表した。",
+      "upside": "総合指数が予想と50を上回ると、サービス消費の堅さとしてS&P500が買われやすい。",
+      "downside": "予想を下回り50割れだと、発表後の時間帯にS&P500が売られやすい。",
+      "swing": "総合より価格・雇用の内訳が金利見通しに響くため、雇用統計とあわせて見る。",
+      "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "sourceName": "Institute for Supply Management"
+    },
+    {
       "id": "us-employment-2026-11",
       "jstDate": "2026-12-04",
       "jstTime": "22:30",
@@ -27,7 +59,7 @@
       "name": "米国 雇用統計",
       "shortName": "雇用統計",
       "category": "macro",
-      "consensus": "未発表。BLSは11月分を12月4日8:30（東部時間）に公表する予定である。",
+      "consensus": "11月分は非農業部門雇用者数が前月比-6,000人で市場予想を下回り、失業率は4.0%に低下した。BLSは12月4日8:30（東部時間）に公表した。",
       "upside": "雇用の伸びが予想を上回ると、景気の底堅さでS&P500が買われやすい。",
       "downside": "失業率の上昇や伸びの鈍化なら、景気懸念でS&P500が売られやすい。",
       "swing": "平均時給の伸びが物価に波及するかを見て、CPIとあわせて判断する。",
@@ -99,6 +131,22 @@
       "sourceName": "BLS"
     },
     {
+      "id": "ant-lockup-release-2026-12-15",
+      "jstDate": "2026-12-15",
+      "jstTime": "23:30",
+      "usMarketDate": "2026-12-15",
+      "etTime": "09:30",
+      "name": "Anthropic ロックアップ解除",
+      "shortName": "ANTロックアップ解除",
+      "category": "ipo",
+      "consensus": "未発表。目論見書（Form 424B4）の段階的解除スケジュールでは、12月15日に大口保有者分を中心に最大約3.03億株（Class A 約1.74億株・Class N 約1.29億株）が売却可能になる。",
+      "upside": "実際の売却が限定的なら、需給悪化の懸念が後退し、ANTとAI関連株が買い戻されやすい。",
+      "downside": "まとまった売却が出れば、ANTの下押しに加えて半導体・大型成長株のセンチメントが悪化し、S&P500が押されやすい。",
+      "swing": "解除は売却可能化であって売却そのものではないため、当日の出来高と引け方で実際の売り圧力を確認する。",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "sourceName": "Anthropic 目論見書（SEC Form 424B4）"
+    },
+    {
       "id": "us-retail-sales-2026-11",
       "jstDate": "2026-12-16",
       "jstTime": "22:30",
@@ -124,12 +172,12 @@
       "shortName": "ラトニック証言",
       "category": "politics",
       "estimated": true,
-      "consensus": "未発表。米東部時間12月17日に上院銀行委員会で宣誓付き聴取の予定と報じられている。時刻と公開形式（公開・非公開）は流動的で、日本時間では18日になる見込み。",
+      "consensus": "未発表。委員会は12月2日に12月17日の宣誓付き聴取で合意したと発表し、ラトニック氏は同日、公開での証言に応じる意向を示した。時刻は未発表で、日本時間では18日になる見込み。",
       "upside": "輸出管理の見通しが明確になれば、半導体株の不確実性後退でS&P500が買われやすい。",
       "downside": "対中規制の強化姿勢が示されれば、半導体株売りでS&P500が押されやすい。",
       "swing": "証言内容より議事録や報道の確定後に方向を見る。",
-      "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-      "sourceName": "NPR"
+      "sourceUrl": "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony?cid=external-feeds_iluminar_meta",
+      "sourceName": "CNN"
     },
     {
       "id": "mu-earnings-fy27q1",
@@ -180,22 +228,6 @@
       "sourceName": "U.S. Bureau of Economic Analysis (BEA)"
     },
     {
-      "id": "early-close-2026-12-24",
-      "jstDate": "2026-12-25",
-      "jstTime": "03:00",
-      "usMarketDate": "2026-12-24",
-      "etTime": "13:00",
-      "name": "クリスマスイブの早期終了",
-      "shortName": "早期終了",
-      "category": "market",
-      "consensus": "未発表。NYSEは12月24日の株式取引を東部時間13:00で終える。",
-      "upside": "午前中に買いが残っていれば、早い引けまで方向を維持しやすい。",
-      "downside": "参加者が薄いため、まとまった売りが指数を通常より大きく押しやすい。",
-      "swing": "早期終了日の方向は休場明けの本番と見ず、週明けの寄り付きで確認する。",
-      "sourceUrl": "https://www.nyse.com/markets/hours-calendars",
-      "sourceName": "NYSE"
-    },
-    {
       "id": "christmas-2026",
       "jstDate": "2026-12-25",
       "jstTime": null,
@@ -208,6 +240,22 @@
       "upside": "休場前の通常取引で買われた方向が、再開日の寄り付きで続くことがある。",
       "downside": "休場前にポジション落としの売りが重なると、再開日の寄り付きまで重い。",
       "swing": "方向は再開後の通常出来高が戻ってから確認する。",
+      "sourceUrl": "https://www.nyse.com/markets/hours-calendars",
+      "sourceName": "NYSE"
+    },
+    {
+      "id": "early-close-2026-12-24",
+      "jstDate": "2026-12-25",
+      "jstTime": "03:00",
+      "usMarketDate": "2026-12-24",
+      "etTime": "13:00",
+      "name": "クリスマスイブの早期終了",
+      "shortName": "早期終了",
+      "category": "market",
+      "consensus": "未発表。NYSEは12月24日の株式取引を東部時間13:00で終える。",
+      "upside": "午前中に買いが残っていれば、早い引けまで方向を維持しやすい。",
+      "downside": "参加者が薄いため、まとまった売りが指数を通常より大きく押しやすい。",
+      "swing": "早期終了日の方向は休場明けの本番と見ず、週明けの寄り付きで確認する。",
       "sourceUrl": "https://www.nyse.com/markets/hours-calendars",
       "sourceName": "NYSE"
     },
@@ -226,6 +274,23 @@
       "swing": "米国市場の通常取引として扱い、日本株の持越判断は大納会の引けで区切る。",
       "sourceUrl": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "sourceName": "日本取引所グループ（営業時間・休業日一覧）"
+    },
+    {
+      "id": "fomc-minutes-2026-12",
+      "jstDate": "2026-12-31",
+      "jstTime": "04:00",
+      "usMarketDate": "2026-12-30",
+      "etTime": "14:00",
+      "name": "FOMC 議事要旨（12月8–9日会合）",
+      "shortName": "FOMC議事要旨",
+      "category": "macro",
+      "estimated": true,
+      "consensus": "未発表。連邦準備制度は12月8–9日会合の要旨を12月30日14:00（東部時間）に公開する見込み（政策決定から3週間後の公表が慣例で、日付は推定）。",
+      "upside": "声明より緩和寄りの記述が多ければ、公開後の時間帯にS&P500が買われやすい。",
+      "downside": "インフレ警戒が声明より強ければ、金利上昇で午後の取引が売られやすい。",
+      "swing": "文言より、公開後の米国債利回りが当日終値まで動いたかを見る。",
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "sourceName": "連邦準備制度（FOMCカレンダー）"
     }
   ]
 }
