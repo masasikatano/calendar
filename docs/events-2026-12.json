@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-08",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -147,6 +147,22 @@
       "sourceName": "BLS"
     },
     {
+      "id": "us-gov-funding-deadline-2026-12-11",
+      "jstDate": "2026-12-12",
+      "jstTime": "13:59",
+      "usMarketDate": "2026-12-11",
+      "etTime": "23:59",
+      "name": "政府資金期限（暫定予算失効）",
+      "shortName": "政府資金期限",
+      "category": "politics",
+      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効し、合意できなければ12月12日から政府閉鎖となる。予測市場では12月7日時点で閉鎖確率が約2割とみられている。",
+      "upside": "期限前に合意が成立すれば、閉鎖懸念の後退でS&P500が買い戻されやすい。",
+      "downside": "合意できず政府閉鎖に入れば、経済指標の公表停止と消費への影響懸念でS&P500が押されやすい。",
+      "swing": "期限は金曜深夜（東部時間）のため、週末の交渉結果を確認してから週明けの持越を判断する。",
+      "sourceUrl": "https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/",
+      "sourceName": "GOV.HOUSE（議会動向、Congress.gov集計）"
+    },
+    {
       "id": "ant-lockup-release-2026-12-15",
       "jstDate": "2026-12-15",
       "jstTime": "23:30",
@@ -226,6 +242,38 @@
       "swing": "満期日の引け方向が週明けの寄り付きまで残るかは半々で、方向確定とは見ない。",
       "sourceUrl": "https://www.theocc.com/clearance-and-settlement/industry-services/expiration-calendar",
       "sourceName": "Options Clearing Corporation"
+    },
+    {
+      "id": "ant-nasdaq100-inclusion-2026-12-21",
+      "jstDate": "2026-12-21",
+      "jstTime": "23:30",
+      "usMarketDate": "2026-12-21",
+      "etTime": "09:30",
+      "name": "Anthropic Nasdaq-100組み入れ",
+      "shortName": "ANT指数組み入れ",
+      "category": "market",
+      "consensus": "未発表。Nasdaqは12月3日、Anthropic（ANT）がFast Entry規定により12月21日寄り前からNasdaq-100に組み入れられると発表した。年次入替の全結果は12月11日引け後に発表される。",
+      "upside": "パッシブ買いの需給が意識されれば、ANTと大型成長株が支えられ、S&P500にも波及しやすい。",
+      "downside": "12月15日のロックアップ解除の売りが組み入れ買いを上回れば、ANTの下押しがAI関連株のセンチメントを悪化させやすい。",
+      "swing": "実際の需給は発効前営業日12月18日の引けに集中するため、当日の出来高と引け方で確認する。",
+      "sourceUrl": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "sourceName": "Nasdaq 公式発表"
+    },
+    {
+      "id": "sp500-quarterly-rebalance-2026-12-21",
+      "jstDate": "2026-12-21",
+      "jstTime": "23:30",
+      "usMarketDate": "2026-12-21",
+      "etTime": "09:30",
+      "name": "S&P500四半期リバランス",
+      "shortName": "S&Pリバランス",
+      "category": "market",
+      "consensus": "未発表。S&P Dow Jones Indicesは12月4日、四半期リバランスでCheniere EnergyとRoivant SciencesをS&P500に追加し、Alexandria Real EstateとMosaicを除外すると発表した。発効は12月21日寄り前である。",
+      "upside": "追加銘柄へのパッシブ買いが入れば、対象銘柄が押し上げられやすい。",
+      "downside": "除外銘柄への売りが集中すれば、対象銘柄が下押しされやすい。",
+      "swing": "指数全体への影響は限定的で、需給は12月18日の引けに集中するため、方向ではなく出来高の偏りとして見る。",
+      "sourceUrl": "https://www.wcia.com/business/press-releases/cision/20261204NY13024/cheniere-energy-and-roivant-sciences-set-to-join-s-others-to-join-sp-midcap-400-and-sp-smallcap-600/",
+      "sourceName": "S&P Dow Jones Indices（PRNewswire）"
     },
     {
       "id": "us-pce-2026-11",
