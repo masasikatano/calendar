@@ -278,6 +278,7 @@
     var monthParts = (data.month || currentMonth).split("-");
     var targetYear = Number(monthParts[0]);
     var targetMonth = Number(monthParts[1]) - 1;
+    var todayIso = isoDate(new Date());
     var cursor = new Date(targetYear, targetMonth, 1);
     var lead = (cursor.getDay() + 6) % 7;
     cursor.setDate(1 - lead);
@@ -293,7 +294,7 @@
         var button = document.createElement("button");
         button.type = "button";
         button.className =
-          "cell" + (isWeekend ? " weekend" : "") + (isHoliday ? " holiday" : "");
+          "cell" + (isWeekend ? " weekend" : "") + (isHoliday ? " holiday" : "") + (iso === todayIso ? " today" : "");
         button.setAttribute("data-date", iso);
         if (isHoliday) button.setAttribute("aria-label", iso + " 休場");
         var head = document.createElement("div");

@@ -126,7 +126,7 @@ body {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 6px;
 }
 
@@ -141,6 +141,7 @@ body {
 .dow.weekend { color: #c9a86a; }
 
 .cell {
+  min-width: 0;
   min-height: 132px;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -165,6 +166,9 @@ body {
 .cell.holiday { background: #2b2413; border-color: #7a6420; }
 .cell.holiday .day-num { color: var(--market); font-weight: 700; }
 
+.cell.today { border: 2px solid #58a6ff; }
+.cell.today .day-num { font-weight: 700; }
+
 .cell-head {
   display: flex;
   align-items: center;
@@ -177,7 +181,7 @@ body {
 
 .cell-events {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 3px;
   min-width: 0;
 }
