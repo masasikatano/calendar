@@ -1,22 +1,8 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
-  "unconfirmed": [
-    {
-      "id": "huang-house-intel-classified-2026-12",
-      "name": "フアン氏への機密聴取（下院情報特別委）",
-      "window": "2026年12月9日",
-      "confirmed": false,
-      "category": "politics",
-      "consensus": "未発表。クロフォード委員長が12月2日付書簡で12月9日の機密聴取への出席を要請した段階で、フアン氏が応じるかは確定していない。",
-      "upside": "開催されて疑惑が後退すれば、半導体株の買いでS&P500が支えられやすい。",
-      "downside": "開催されて新たな疑念が出れば、半導体株売りでS&P500が押されやすい。",
-      "swing": "非公開のため内容は報道待ちで、当日の方向には乗らない。",
-      "sourceUrl": "https://intelligence.house.gov/2026/12/02/crawford-requests-nvidias-jensen-huang-appear-for-classified-hearing-before-house-intel-committee/",
-      "sourceName": "下院情報特別委員会"
-    }
-  ],
+  "unconfirmed": [],
   "events": [
     {
       "id": "ism-manufacturing-2026-12",
@@ -147,6 +133,23 @@
       "sourceName": "BLS"
     },
     {
+      "id": "huang-house-intel-classified-2026-12",
+      "jstDate": "2026-12-11",
+      "jstTime": null,
+      "usMarketDate": "2026-12-10",
+      "etTime": null,
+      "name": "フアン氏への機密聴取（下院情報特別委）",
+      "shortName": "フアン機密聴取",
+      "category": "politics",
+      "estimated": true,
+      "consensus": "未発表。下院情報特別委員会は12月4日、フアン氏が12月10日（東部時間）に全委員を前に機密聴取で証言すると発表した。時刻は未発表で、日本時間では11日になる見込み。",
+      "upside": "開催されて疑惑が後退すれば、半導体株の買いでS&P500が支えられやすい。",
+      "downside": "開催されて新たな疑念が出れば、半導体株売りでS&P500が押されやすい。",
+      "swing": "非公開のため内容は報道待ちで、当日の方向には乗らない。",
+      "sourceUrl": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+      "sourceName": "下院情報特別委員会"
+    },
+    {
       "id": "us-gov-funding-deadline-2026-12-11",
       "jstDate": "2026-12-12",
       "jstTime": "13:59",
@@ -155,12 +158,12 @@
       "name": "政府資金期限（暫定予算失効）",
       "shortName": "政府資金期限",
       "category": "politics",
-      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効し、合意できなければ12月12日から政府閉鎖となる。予測市場では12月7日時点で閉鎖確率が約2割とみられている。",
+      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効する。下院歳出委員会は12月8日、2027年3月19日まで資金を延長し2本の通年歳出法案を付ける暫定予算案を公表したが、成立には上院の合意と大統領の署名が必要である。",
       "upside": "期限前に合意が成立すれば、閉鎖懸念の後退でS&P500が買い戻されやすい。",
       "downside": "合意できず政府閉鎖に入れば、経済指標の公表停止と消費への影響懸念でS&P500が押されやすい。",
       "swing": "期限は金曜深夜（東部時間）のため、週末の交渉結果を確認してから週明けの持越を判断する。",
-      "sourceUrl": "https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/",
-      "sourceName": "GOV.HOUSE（議会動向、Congress.gov集計）"
+      "sourceUrl": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+      "sourceName": "下院歳出委員会"
     },
     {
       "id": "ant-lockup-release-2026-12-15",
