@@ -157,12 +157,12 @@
       "name": "政府資金期限（暫定予算失効）",
       "shortName": "政府資金期限",
       "category": "politics",
-      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効する。下院は12月9日、2027年3月19日まで資金を延長し2本の通年歳出法案を付ける暫定予算案を344対74で可決したが、成立には上院の合意と大統領の署名が必要である。",
+      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効する。下院は12月9日に2027年3月19日まで延長する暫定予算案を344対74で可決したが、上院では同日、国防・農業法案などを含む大型パッケージの審議入り手続き投票が45対50で否決され、成立には上院の合意と大統領の署名がなお必要である。",
       "upside": "期限前に合意が成立すれば、閉鎖懸念の後退でS&P500が買い戻されやすい。",
       "downside": "合意できず政府閉鎖に入れば、経済指標の公表停止と消費への影響懸念でS&P500が押されやすい。",
       "swing": "期限は金曜深夜（東部時間）のため、週末の交渉結果を確認してから週明けの持越を判断する。",
-      "sourceUrl": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
-      "sourceName": "下院歳出委員会"
+      "sourceUrl": "https://www.aa.com.tr/en/americas/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown/4153785",
+      "sourceName": "Anadolu Agency"
     },
     {
       "id": "ant-lockup-release-2026-12-15",
