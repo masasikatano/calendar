@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [],
@@ -125,11 +125,11 @@
       "name": "米国 CPI",
       "shortName": "CPI",
       "category": "macro",
-      "consensus": "未発表。BLSは11月分を12月10日8:30（東部時間）に公表する予定である。",
+      "consensus": "11月分は総合が前月比-0.1%（前年比3.7%）、食品・エネルギーを除くコアが前月比0.2%（前年比2.9%）だった。BLSは12月10日8:30（東部時間）に公表した。",
       "upside": "物価の伸びが予想を下回ると、利下げ期待でS&P500が買われやすい。",
       "downside": "物価の伸びが予想を上回ると、利下げ後退の懸念でS&P500が売られやすい。",
       "swing": "コアの伸びが鈍化しているかを、総合と切り分けて見る。",
-      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "sourceUrl": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "sourceName": "BLS"
     },
     {
@@ -141,12 +141,12 @@
       "name": "フアン氏への機密聴取（下院情報特別委）",
       "shortName": "フアン機密聴取",
       "category": "politics",
-      "consensus": "未発表。下院情報特別委員会の公式日程では、フアン氏が12月10日14:00（東部時間、日本時間11日04:00）に全委員を前に機密聴取で証言する。",
+      "consensus": "フアン氏は12月10日14:00（東部時間、日本時間11日04:00）から下院情報特別委員会の機密聴取に約3時間出席した。非公開のため議事録や公式の要旨は公表されていない。",
       "upside": "開催されて疑惑が後退すれば、半導体株の買いでS&P500が支えられやすい。",
       "downside": "開催されて新たな疑念が出れば、半導体株売りでS&P500が押されやすい。",
       "swing": "非公開のため内容は報道待ちで、当日の方向には乗らない。",
-      "sourceUrl": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
-      "sourceName": "下院委員会日程（Committee Repository）"
+      "sourceUrl": "https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/",
+      "sourceName": "USA TODAY"
     },
     {
       "id": "us-gov-funding-deadline-2026-12-11",
@@ -157,12 +157,12 @@
       "name": "政府資金期限（暫定予算失効）",
       "shortName": "政府資金期限",
       "category": "politics",
-      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効する。下院は12月9日に2027年3月19日まで延長する暫定予算案を344対74で可決したが、上院では同日、国防・農業法案などを含む大型パッケージの審議入り手続き投票が45対50で否決され、成立には上院の合意と大統領の署名がなお必要である。",
+      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効する。下院は12月9日に2027年3月19日まで延長する暫定予算案を344対74で可決し、上院では大型パッケージの審議入り手続き投票が45対50で否決された後、下院案への討論終結動議が提出され、12月11日に審議入り投票が見込まれる。最終採決は週末にずれ込む可能性があり、成立には上院の合意と大統領の署名がなお必要である。",
       "upside": "期限前に合意が成立すれば、閉鎖懸念の後退でS&P500が買い戻されやすい。",
       "downside": "合意できず政府閉鎖に入れば、経済指標の公表停止と消費への影響懸念でS&P500が押されやすい。",
       "swing": "期限は金曜深夜（東部時間）のため、週末の交渉結果を確認してから週明けの持越を判断する。",
-      "sourceUrl": "https://www.aa.com.tr/en/americas/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown/4153785",
-      "sourceName": "Anadolu Agency"
+      "sourceUrl": "https://www.northjersey.com/story/news/2026/12/10/government-shutdown-2026-update-when-will-senate-vote-dec-11-friday-deadline-latest-news-updates/93172916007/",
+      "sourceName": "NorthJersey.com"
     },
     {
       "id": "ant-lockup-release-2026-12-15",
@@ -198,20 +198,19 @@
     },
     {
       "id": "lutnick-senate-banking-2026-12-17",
-      "jstDate": "2026-12-18",
-      "jstTime": null,
+      "jstDate": "2026-12-17",
+      "jstTime": "23:00",
       "usMarketDate": "2026-12-17",
-      "etTime": null,
+      "etTime": "09:00",
       "name": "ラトニック商務長官の上院銀行委証言",
       "shortName": "ラトニック証言",
       "category": "politics",
-      "estimated": true,
-      "consensus": "未発表。委員会は12月2日に12月17日の宣誓付き聴取で合意したと発表し、ラトニック氏は同日、公開での証言に応じる意向を示した。時刻は未発表で、日本時間では18日になる見込み。",
+      "consensus": "未発表。上院銀行委員会の公式日程では、ラトニック商務長官を証人とする公開聴取「Oversight of U.S. Export Controls」を12月17日9:00（東部時間、日本時間同日23:00）に開く。",
       "upside": "輸出管理の見通しが明確になれば、半導体株の不確実性後退でS&P500が買われやすい。",
       "downside": "対中規制の強化姿勢が示されれば、半導体株売りでS&P500が押されやすい。",
       "swing": "証言内容より議事録や報道の確定後に方向を見る。",
-      "sourceUrl": "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony?cid=external-feeds_iluminar_meta",
-      "sourceName": "CNN"
+      "sourceUrl": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "sourceName": "上院銀行委員会"
     },
     {
       "id": "mu-earnings-fy27q1",
