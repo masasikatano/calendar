@@ -165,6 +165,22 @@
       "sourceName": "White House（署名告知）"
     },
     {
+      "id": "bis-quantum-semiconductor-rule-2026-12-15",
+      "jstDate": "2026-12-15",
+      "jstTime": null,
+      "usMarketDate": "2026-12-15",
+      "etTime": null,
+      "name": "BIS暫定最終規則の発効（量子・半導体技術の輸出管理）",
+      "shortName": "BIS輸出管理規則",
+      "category": "politics",
+      "consensus": "未発表。商務省産業安全保障局（BIS）の暫定最終規則（FR Doc. 2026-25447）は12月15日の連邦官報掲載と同時に発効する。大規模ヘリウム冷凍システム、極低温電子回路設計自動化（Cryo-ECAD）ソフト、超安定共振器キャビティ、裏面電源供給（BSPD）ソフト・技術に世界規模のライセンス要件を課し、新規ECCN4件の追加と既存ECCN4件の改定を行う。意見公募は掲載から60日間である。",
+      "upside": "規制対象が狭く特定技術に限られると受け止められれば、半導体株の不確実性後退でS&P500が支えられやすい。",
+      "downside": "EDA・半導体関連企業の輸出や顧客対応への影響が広いと見られれば、半導体株売りでS&P500が押されやすい。",
+      "swing": "発効日当日の方向には乗らず、対象企業とライセンス運用の確定を待つ。",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "sourceName": "Federal Register（BIS暫定最終規則）"
+    },
+    {
       "id": "ant-lockup-release-2026-12-15",
       "jstDate": "2026-12-15",
       "jstTime": "23:30",
