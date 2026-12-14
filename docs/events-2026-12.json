@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-15",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [],
@@ -157,12 +157,12 @@
       "name": "政府資金期限（暫定予算失効）",
       "shortName": "政府資金期限",
       "category": "politics",
-      "consensus": "未発表。現行の暫定予算（P.L. 119-103）は12月11日23:59（東部時間）で失効する。下院が12月9日に344対74で可決した2027年3月19日までの延長案について、上院は12月11日に討論終結動議を85対14で可決した。成立には上院の最終採決と大統領の署名がなお必要である。",
+      "consensus": "政府資金法案 H.R. 1520 は12月11日夜（東部時間）に上院を82対14で最終可決し、12月12日に大統領が署名した。部分閉鎖は回避され、その他機関の資金は2027年3月19日まで延長された（立法府・軍事建設・退役軍人省は2027年度通年）。",
       "upside": "期限前に合意が成立すれば、閉鎖懸念の後退でS&P500が買い戻されやすい。",
       "downside": "合意できず政府閉鎖に入れば、経済指標の公表停止と消費への影響懸念でS&P500が押されやすい。",
-      "swing": "期限は金曜深夜（東部時間）のため、週末の交渉結果を確認してから週明けの持越を判断する。",
-      "sourceUrl": "https://www.dailypress.senate.gov/friday-december-11-2026/",
-      "sourceName": "上院デイリープレス"
+      "swing": "署名済みのため閉鎖リスクは後退し、次の資金期限は2027年3月19日である。",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "sourceName": "White House（署名告知）"
     },
     {
       "id": "ant-lockup-release-2026-12-15",
@@ -253,12 +253,12 @@
       "name": "Anthropic Nasdaq-100組み入れ",
       "shortName": "ANT指数組み入れ",
       "category": "market",
-      "consensus": "未発表。Nasdaqは12月3日、Anthropic（ANT）がFast Entry規定により12月21日寄り前からNasdaq-100に組み入れられると発表した。年次入替の全結果は12月11日引け後に発表される。",
+      "consensus": "未発表。Nasdaqは12月3日、Anthropic（ANT）がFast Entry規定により12月21日寄り前からNasdaq-100に組み入れられると発表した。12月11日20:00（東部時間）発表の年次入れ替え全結果では、追加はANT・GM・HLT・KMB・MDLN、除外はALNY・CRWV・DXCM・MCHP・ODFLで、12月21日寄り前から発効する。",
       "upside": "パッシブ買いの需給が意識されれば、ANTと大型成長株が支えられ、S&P500にも波及しやすい。",
       "downside": "12月15日のロックアップ解除の売りが組み入れ買いを上回れば、ANTの下押しがAI関連株のセンチメントを悪化させやすい。",
       "swing": "実際の需給は発効前営業日12月18日の引けに集中するため、当日の出来高と引け方で確認する。",
-      "sourceUrl": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
-      "sourceName": "Nasdaq 公式発表"
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+      "sourceName": "Nasdaq 公式発表（GlobeNewswire）"
     },
     {
       "id": "sp500-quarterly-rebalance-2026-12-21",
