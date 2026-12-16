@@ -2,7 +2,21 @@
   "asOf": "2026-12-16",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "id": "fy2027-ndaa-chip-controls-2026-12",
+      "window": "2026年12月中（次回採決日未定）",
+      "name": "FY2027 NDAAの審議（チップ輸出規制3法案入り）",
+      "shortName": "FY2027 NDAA",
+      "category": "politics",
+      "consensus": "未発表。FY2027国防授権法案（H.R. 11244）にはAI OVERWATCH Act、Chip Security Act、MATCH Actのチップ輸出規制3法案が盛り込まれている。下院は12月15日に審議入りルールを212対216で否決し（2度目）、本会議採決は行われていない。次回採決日は未定で、第119議会は2027年1月3日正午に終了する。",
+      "upside": "年内に成立せず規制強化が先送りとなれば、半導体株の不確実性後退でS&P500が支えられやすい。",
+      "downside": "再上程され成立方向へ進めば、対中チップ輸出規制の強化懸念で半導体株が売られ、S&P500が押されやすい。",
+      "swing": "採決日が確定するまでは方向に乗らず、再上程の有無を確認する。",
+      "sourceUrl": "https://ndaa.ai/fy2027/status",
+      "sourceName": "FY2027 NDAA status tracker"
+    }
+  ],
   "events": [
     {
       "id": "ism-manufacturing-2026-12",
