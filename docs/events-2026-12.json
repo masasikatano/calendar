@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [],
@@ -173,11 +173,11 @@
       "name": "BIS暫定最終規則の発効（量子・半導体技術の輸出管理）",
       "shortName": "BIS輸出管理規則",
       "category": "politics",
-      "consensus": "未発表。商務省産業安全保障局（BIS）の暫定最終規則（FR Doc. 2026-25447）は12月15日の連邦官報掲載と同時に発効する。大規模ヘリウム冷凍システム、極低温電子回路設計自動化（Cryo-ECAD）ソフト、超安定共振器キャビティ、裏面電源供給（BSPD）ソフト・技術に世界規模のライセンス要件を課し、新規ECCN4件の追加と既存ECCN4件の改定を行う。意見公募は掲載から60日間である。",
+      "consensus": "未発表。商務省産業安全保障局（BIS）の暫定最終規則（FR Doc. 2026-25447）は12月15日に連邦官報へ掲載され、同日発効した。大規模ヘリウム冷凍システム、極低温電子回路設計自動化（Cryo-ECAD）ソフト、超安定共振器キャビティ、裏面電源供給（BSPD）ソフト・技術に世界規模のライセンス要件を課し、新規ECCN4件の追加と既存ECCN4件の改定を行う。意見公募の期限は2027年2月16日である。",
       "upside": "規制対象が狭く特定技術に限られると受け止められれば、半導体株の不確実性後退でS&P500が支えられやすい。",
       "downside": "EDA・半導体関連企業の輸出や顧客対応への影響が広いと見られれば、半導体株売りでS&P500が押されやすい。",
-      "swing": "発効日当日の方向には乗らず、対象企業とライセンス運用の確定を待つ。",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "swing": "発効済みのため、対象企業とライセンス運用の確定を待つ。",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm",
       "sourceName": "Federal Register（BIS暫定最終規則）"
     },
     {
@@ -189,10 +189,10 @@
       "name": "Anthropic ロックアップ解除",
       "shortName": "ANTロックアップ解除",
       "category": "ipo",
-      "consensus": "未発表。目論見書（Form 424B4）の段階的解除スケジュールでは、12月15日に大口保有者分を中心に最大約3.03億株（Class A 約1.74億株・Class N 約1.29億株）が売却可能になる。",
+      "consensus": "未発表。目論見書（Form 424B4）の段階的解除スケジュールでは、12月15日に大口保有者分を中心に最大約3.03億株（Class A 約1.74億株・Class N 約1.29億株）が売却可能になった。",
       "upside": "実際の売却が限定的なら、需給悪化の懸念が後退し、ANTとAI関連株が買い戻されやすい。",
       "downside": "まとまった売却が出れば、ANTの下押しに加えて半導体・大型成長株のセンチメントが悪化し、S&P500が押されやすい。",
-      "swing": "解除は売却可能化であって売却そのものではないため、当日の出来高と引け方で実際の売り圧力を確認する。",
+      "swing": "解除は売却可能化であって売却そのものではないため、実際の売り圧力は出来高と引け方で確認する。",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
       "sourceName": "Anthropic 目論見書（SEC Form 424B4）"
     },
