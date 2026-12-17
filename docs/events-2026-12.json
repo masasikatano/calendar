@@ -1,22 +1,8 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
-  "unconfirmed": [
-    {
-      "id": "fy2027-ndaa-chip-controls-2026-12",
-      "window": "2026年12月中（次回採決日未定）",
-      "name": "FY2027 NDAAの審議（チップ輸出規制3法案入り）",
-      "shortName": "FY2027 NDAA",
-      "category": "politics",
-      "consensus": "未発表。FY2027国防授権法案（H.R. 11244）にはAI OVERWATCH Act、Chip Security Act、MATCH Actのチップ輸出規制3法案が盛り込まれている。下院は12月15日に審議入りルールを212対216で否決し（2度目）、本会議採決は行われていない。次回採決日は未定で、第119議会は2027年1月3日正午に終了する。",
-      "upside": "年内に成立せず規制強化が先送りとなれば、半導体株の不確実性後退でS&P500が支えられやすい。",
-      "downside": "再上程され成立方向へ進めば、対中チップ輸出規制の強化懸念で半導体株が売られ、S&P500が押されやすい。",
-      "swing": "採決日が確定するまでは方向に乗らず、再上程の有無を確認する。",
-      "sourceUrl": "https://ndaa.ai/fy2027/status",
-      "sourceName": "FY2027 NDAA status tracker"
-    }
-  ],
+  "unconfirmed": [],
   "events": [
     {
       "id": "ism-manufacturing-2026-12",
@@ -219,12 +205,28 @@
       "name": "米国 小売売上高",
       "shortName": "小売売上高",
       "category": "macro",
-      "consensus": "未発表。国勢調査局は11月分を12月16日8:30（東部時間）に公表する予定で、年末商戦序盤の個人消費を映す。",
+      "consensus": "11月分は前月比0.0%（7,487億ドル）で、前年同月比6.2%増だった。国勢調査局は12月16日8:30（東部時間）に公表し、ガソリンスタンド売上高は前月比5.3%減だった。",
       "upside": "予想を上回ると、年末商戦への期待でS&P500が買われやすい。",
       "downside": "予想を下回ると、消費鈍化の懸念でS&P500が売られやすい。",
       "swing": "ブラックフライデー後の消費の勢いが続くかを、翌日の値動きで確認する。",
-      "sourceUrl": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "sourceUrl": "https://www.census.gov/retail/marts/www/marts_current.pdf",
       "sourceName": "U.S. Census Bureau"
+    },
+    {
+      "id": "fy2027-ndaa-chip-controls-2026-12",
+      "jstDate": "2026-12-17",
+      "jstTime": "10:30",
+      "usMarketDate": "2026-12-16",
+      "etTime": "20:30",
+      "name": "FY2027 NDAAの下院採決（チップ輸出規制3法案入り）",
+      "shortName": "FY2027 NDAA",
+      "category": "politics",
+      "consensus": "チップ輸出規制3法案（AI OVERWATCH Act、Chip Security Act、MATCH Act）入りのFY2027国防授権法案（H.R. 11244）は、12月16日の規則停止手続きによる下院採決で205対216で否決された。可決には投票議員の3分の2が必要だったが、過半数にも届かなかった。",
+      "upside": "可決に至らず規制強化が先送りとなれば、半導体株の不確実性後退でS&P500が支えられやすい。",
+      "downside": "3分の2で可決し成立方向へ進めば、対中チップ輸出規制の強化懸念で半導体株が売られ、S&P500が押されやすい。",
+      "swing": "下院で否決され、チップ輸出規制の成立方向は一旦止まった。今後の再提出や上院版の扱いを確認する。",
+      "sourceUrl": "https://chu.house.gov/media-center/press-releases/rep-chu-votes-no-final-fy2027-ndaa",
+      "sourceName": "米国下院議員 Judy Chu"
     },
     {
       "id": "lutnick-senate-banking-2026-12-17",
