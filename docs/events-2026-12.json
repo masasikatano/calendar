@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [],
@@ -237,12 +237,12 @@
       "name": "ラトニック商務長官の上院銀行委証言",
       "shortName": "ラトニック証言",
       "category": "politics",
-      "consensus": "未発表。上院銀行委員会の公式日程では、ラトニック商務長官を証人とする公開聴取「Oversight of U.S. Export Controls」を12月17日9:00（東部時間、日本時間同日23:00）に開く。",
+      "consensus": "上院銀行委員会は12月17日に3時間超の公開聴取を開き、Megaspeedのブラックリスト掲載遅延やAI Diffusion Rule撤回を巡り与野党から批判が相次いだ。ラトニック長官は責任をベッセント財務長官・グリアUSTR代表らに帰しつつ、中国へ転用されたチップを無効化するソフトウェアを義務付ける規則を策定中だと述べた。",
       "upside": "輸出管理の見通しが明確になれば、半導体株の不確実性後退でS&P500が買われやすい。",
       "downside": "対中規制の強化姿勢が示されれば、半導体株売りでS&P500が押されやすい。",
-      "swing": "証言内容より議事録や報道の確定後に方向を見る。",
-      "sourceUrl": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
-      "sourceName": "上院銀行委員会"
+      "swing": "委員会はベッセント・グリア両氏の証言も求める方針で、NVIDIA取締役らには2027年1月29日までの証言を求めたため、輸出管理の不確実性は年明けも残る。",
+      "sourceUrl": "https://www.usatoday.com/story/news/politics/2026/12/17/five-takeaways-lutnick-bipartisan-grilling-public-hearing/93281306007/",
+      "sourceName": "USA Today"
     },
     {
       "id": "mu-earnings-fy27q1",
@@ -253,12 +253,12 @@
       "name": "Micron 決算（電話会議）",
       "shortName": "Micron決算",
       "category": "earnings",
-      "consensus": "未発表。会社は11月19日に2027年度第1四半期の電話会議を12月17日（東部時間）16:30に開くと発表した。",
+      "consensus": "2027年度第1四半期（12月3日終了）は売上高636.1億ドルで過去最高となり、会社見通しの上限を超えた。非GAAP希薄化EPSは39.93ドルで、2027年度第2四半期の売上高見通しは680億ドル±15億ドル、非GAAP希薄化EPS見通しは43.50ドル±1.00ドルである。",
       "upside": "DRAM・NANDの価格と見通しが予想超えなら、半導体株買いで指数が支えられやすい。",
       "downside": "在庫や設備投資の弱さが示されれば、メモリ関連が売られやすい。",
-      "swing": "日本時間18日早朝の発表のため、当日の寄り付きで方向を確認する。",
-      "sourceUrl": "https://www.fool.com/investing/2026/12/02/should-buy-micron-technology-stock-before-dec-17-answer-complicated/",
-      "sourceName": "Motley Fool"
+      "swing": "実績・見通しとも会社見通しの上限を超えたため、日本時間18日の寄り付きで半導体株全体への波及を確認する。",
+      "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "sourceName": "Micron Technology（IR）"
     },
     {
       "id": "monthly-opex-2026-12",
