@@ -2,7 +2,50 @@
   "asOf": "2026-12-18",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "id": "nvda-board-testimony-2027-01",
+      "window": "2027年1月29日まで（回答期限2026年12月31日）",
+      "name": "NVIDIA取締役・Teter・Kesslerの上院銀行委証言要請",
+      "shortName": "NVDA取締役証言",
+      "confirmed": false,
+      "category": "politics",
+      "consensus": "未発表。上院銀行委のスコット委員長とウォーレン筆頭理事は12月17日、NVIDIA取締役4名（ジョーンズ会長ほか）、法務責任者Teter氏、BIS担当のKessler次官に2027年1月29日までの公開証言を要請し、12月31日までの回答を求めた。ベッセント財務長官とグリアUSTR代表への証言要請も出ているが日付は未定である。",
+      "upside": "証言が穏当な内容で終わり輸出管理の不確実性が後退すれば、半導体株が支えられS&P500も買い戻されやすい。",
+      "downside": "召喚状の発行や規制強化に発展すれば、NVDAを中心に半導体株が売られS&P500が押されやすい。",
+      "swing": "日付が確定するまでは未確定枠として扱い、回答期限の12月31日と証言日の確定を確認する。",
+      "sourceUrl": "https://nypost.com/2026/12/17/us-news/senate-calling-scott-bessent-us-trade-rep-jamieson-greer-to-testify-after-lutnick-testimony/",
+      "sourceName": "New York Post"
+    },
+    {
+      "id": "chip-disable-location-rule-2027-01",
+      "window": "2027年1月中（「数週間内」との発言、公表日未定）",
+      "name": "チップ無効化／位置検証ソフトウェア義務付け規則",
+      "shortName": "チップ無効化規則",
+      "confirmed": false,
+      "category": "politics",
+      "consensus": "未発表。ラトニック商務長官は12月17日の上院銀行委証言で、中国へ流用されたチップを無効化するソフトウェアの搭載をチップメーカーに義務付ける規則を策定中とし、「数週間内」の公表見通しを示した。12月17日時点で連邦官報への掲載はない。",
+      "upside": "規則の対象範囲が限定的で対応コストが小さいと分かれば、半導体株の不確実性後退でS&P500が支えられやすい。",
+      "downside": "対象が広く対中対応コストや誤判定リスクが大きい内容となれば、半導体株が売られS&P500が押されやすい。",
+      "swing": "連邦官報への掲載で対象範囲と施行日が確定するまでは、方向に乗らず公表を確認する。",
+      "sourceUrl": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+      "sourceName": "Reuters"
+    },
+    {
+      "id": "us-china-trade-truce-expiry-2027-01-10",
+      "window": "2027年1月10日期限（延長条件未公表）",
+      "name": "米中貿易休戦の期限と延長交渉",
+      "shortName": "米中貿易休戦期限",
+      "confirmed": false,
+      "category": "politics",
+      "consensus": "未発表。米中貿易休戦は2027年1月10日に期限を迎える。中国商務部は12月17日、両国の交渉チームが延長に向けて作業すると表明したが、延長の期間と条件は公表されていない。",
+      "upside": "期限前に延長が正式に決まれば、関税・希土類規制への懸念が後退しS&P500が支えられやすい。",
+      "downside": "延長がまとまらず期限を迎えれば、関税引き上げや希土類規制の再開懸念でS&P500が売られやすい。",
+      "swing": "延長の正式発表があるまでは期限をバイナリーイベントとして扱い、持越は期限前に区切る。",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says",
+      "sourceName": "The Straits Times"
+    }
+  ],
   "events": [
     {
       "id": "ism-manufacturing-2026-12",
