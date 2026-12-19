@@ -304,6 +304,22 @@
       "sourceName": "Micron Technology（IR）"
     },
     {
+      "id": "bis-entity-list-2026-12-18",
+      "jstDate": "2026-12-18",
+      "jstTime": null,
+      "usMarketDate": "2026-12-18",
+      "etTime": null,
+      "name": "BIS Entity List 47件追加（AIチップ流用関連）",
+      "shortName": "Entity List追加",
+      "category": "politics",
+      "consensus": "未発表。BISは12月18日発効で、Megaspeedインドネシア法人を含む47件をEntity Listへ追加した（FR Doc. 2026-26009、連邦官報掲載は12月22日予定）。対象は全品目ライセンス要で、審査は原則不許可となり、輸送中の在庫分は2027年1月19日まで猶予がある。",
+      "upside": "追加対象が流用関与先に限られ、通常のチップ販売への影響が小さいと受け止められれば、半導体株の売りは限定的になりやすい。",
+      "downside": "輸出管理強化の流れが続くとの見方が強まれば、NVDAを中心に半導体株が売られS&P500が押されやすい。",
+      "swing": "単発の追加で終わるか、チップ無効化規則など次の規制に連なるかを確認する。",
+      "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "sourceName": "Federal Register（公開検査版 FR Doc. 2026-26009）"
+    },
+    {
       "id": "monthly-opex-2026-12",
       "jstDate": "2026-12-19",
       "jstTime": "06:00",
