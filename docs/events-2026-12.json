@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-22",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -264,12 +264,12 @@
       "name": "FY2027 NDAAの下院採決（チップ輸出規制3法案入り）",
       "shortName": "FY2027 NDAA",
       "category": "politics",
-      "consensus": "チップ輸出規制3法案（AI OVERWATCH Act、Chip Security Act、MATCH Act）入りのFY2027国防授権法案（H.R. 11244）は、12月16日の規則停止手続きによる下院採決で205対216で否決された。可決には投票議員の3分の2が必要だったが、過半数にも届かなかった。",
+      "consensus": "チップ輸出規制3法案（AI OVERWATCH Act、Chip Security Act、MATCH Act）入りのFY2027国防授権法案（H.R. 11244）は、12月16日の規則停止手続きによる下院採決で205対216で否決された。上院版（S. 4784）も12月20日03:17（東部時間）のクローチャー採決で56対42となり、必要な5分の3に届かず否決された。",
       "upside": "可決に至らず規制強化が先送りとなれば、半導体株の不確実性後退でS&P500が支えられやすい。",
       "downside": "3分の2で可決し成立方向へ進めば、対中チップ輸出規制の強化懸念で半導体株が売られ、S&P500が押されやすい。",
-      "swing": "下院で否決され、チップ輸出規制の成立方向は一旦止まった。今後の再提出や上院版の扱いを確認する。",
-      "sourceUrl": "https://chu.house.gov/media-center/press-releases/rep-chu-votes-no-final-fy2027-ndaa",
-      "sourceName": "米国下院議員 Judy Chu"
+      "swing": "上下両院とも可決に至らず、FY2027 NDAA自体の成立方向は一旦止まった。チップ輸出規制の単独法案の扱いを別途確認する。",
+      "sourceUrl": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm",
+      "sourceName": "米国上院（Roll Call Vote 340）"
     },
     {
       "id": "lutnick-senate-banking-2026-12-17",
@@ -440,13 +440,12 @@
       "name": "FOMC 議事要旨（12月8–9日会合）",
       "shortName": "FOMC議事要旨",
       "category": "macro",
-      "estimated": true,
-      "consensus": "未発表。連邦準備制度は12月8–9日会合の要旨を12月30日14:00（東部時間）に公開する見込み（政策決定から3週間後の公表が慣例で、日付は推定）。",
+      "consensus": "未発表。連邦準備制度の12月カレンダーでは、12月8–9日会合の議事要旨は12月30日14:00（東部時間）に公開される。",
       "upside": "声明より緩和寄りの記述が多ければ、公開後の時間帯にS&P500が買われやすい。",
       "downside": "インフレ警戒が声明より強ければ、金利上昇で午後の取引が売られやすい。",
       "swing": "文言より、公開後の米国債利回りが当日終値まで動いたかを見る。",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "sourceName": "連邦準備制度（FOMCカレンダー）"
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "sourceName": "連邦準備制度（2026年12月カレンダー）"
     }
   ]
 }
