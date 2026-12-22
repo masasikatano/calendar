@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -24,7 +24,7 @@
       "shortName": "チップ無効化規則",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。ラトニック商務長官は12月17日の上院銀行委証言で、中国へ流用されたチップを無効化するソフトウェアの搭載をチップメーカーに義務付ける規則を策定中とし、「数週間内」の公表見通しを示した。12月17日時点で連邦官報への掲載はない。",
+      "consensus": "未発表。ラトニック商務長官は12月17日の上院銀行委証言で、中国へ流用されたチップを無効化するソフトウェアの搭載をチップメーカーに義務付ける規則を策定中とし、「数週間内」の公表見通しを示した。12月22日時点でも連邦官報への掲載は確認できない。",
       "upside": "規則の対象範囲が限定的で対応コストが小さいと分かれば、半導体株の不確実性後退でS&P500が支えられやすい。",
       "downside": "対象が広く対中対応コストや誤判定リスクが大きい内容となれば、半導体株が売られS&P500が押されやすい。",
       "swing": "連邦官報への掲載で対象範囲と施行日が確定するまでは、方向に乗らず公表を確認する。",
@@ -38,12 +38,12 @@
       "shortName": "米中貿易休戦期限",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。米中貿易休戦は2027年1月10日に期限を迎える。中国商務部は12月17日、両国の交渉チームが延長に向けて作業すると表明したが、延長の期間と条件は公表されていない。",
+      "consensus": "未発表。米中貿易休戦は2027年1月10日に期限を迎え、中国商務部は12月17日に延長に向けて作業すると表明したが、延長の期間と条件は公表されていない。12月22日には同部がS.6088への報復措置を警告し、延長交渉を難しくする要因になっている。",
       "upside": "期限前に延長が正式に決まれば、関税・希土類規制への懸念が後退しS&P500が支えられやすい。",
       "downside": "延長がまとまらず期限を迎えれば、関税引き上げや希土類規制の再開懸念でS&P500が売られやすい。",
       "swing": "延長の正式発表があるまでは期限をバイナリーイベントとして扱い、持越は期限前に区切る。",
-      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says",
-      "sourceName": "The Straits Times"
+      "sourceUrl": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
+      "sourceName": "Nikkei Asia"
     },
     {
       "id": "export-controls-modernization-act-s6088-signing",
@@ -52,12 +52,12 @@
       "shortName": "S.6088署名待ち",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。AI OVERWATCH／Chip Security／MATCHなどチップ輸出規制を束ねたS.6088は、上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し議会を通過した。あとは大統領署名のみで、送付日は未公表、署名期限は送付から日曜を除く10日、拒否権の覆しは第119議会終了の2027年1月3日までである。",
+      "consensus": "未発表。AI OVERWATCH／Chip Security／MATCHなどチップ輸出規制を束ねたS.6088は、上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し、登録法案（ENR）が12月22日にgovinfoへ掲載された。大統領への送付日とホワイトハウスの署名方針は同日時点で公表されておらず、中国商務部は報復措置を警告し、ASMLも中国向け保守への影響を懸念した。",
       "upside": "拒否権行使や不成立となれば、規制強化の先送りで半導体株の不確実性が後退しS&P500が支えられやすい。",
-      "downside": "署名されれば対中チップ輸出のライセンス要件と位置検証義務が法制化され、NVDA/AMD/AVGO等の半導体株が売られS&P500が押されやすい。",
-      "swing": "署名・拒否のいずれかが確定するまでは未確定枠として扱い、成立した場合は施行日程を該当日マスへ移す。",
-      "sourceUrl": "https://wallstreetoutlook.com/news/house-passes-chip-export-control-bill-sending-it-to-trump",
-      "sourceName": "Wall Street Outlook"
+      "downside": "署名されれば対中チップ輸出のライセンス要件と位置検証義務が法制化され、中国の報復措置への懸念も重なってNVDA/AMD/AVGO等の半導体株が売られS&P500が押されやすい。",
+      "swing": "送付日が公表されれば署名期限（送付から日曜を除く10日）が確定するため、署名・拒否とあわせて確認する。成立した場合は施行日程を該当日マスへ移す。",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "sourceName": "govinfo（S.6088登録法案）"
     }
   ],
   "events": [
