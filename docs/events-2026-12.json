@@ -44,6 +44,20 @@
       "swing": "延長の正式発表があるまでは期限をバイナリーイベントとして扱い、持越は期限前に区切る。",
       "sourceUrl": "https://www.straitstimes.com/asia/east-asia/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says",
       "sourceName": "The Straits Times"
+    },
+    {
+      "id": "export-controls-modernization-act-s6088-signing",
+      "window": "署名日未定（送付日未公表、期限は送付から日曜除く10日）",
+      "name": "Export Controls Modernization Act of 2026（S.6088）の大統領署名",
+      "shortName": "S.6088署名待ち",
+      "confirmed": false,
+      "category": "politics",
+      "consensus": "未発表。AI OVERWATCH／Chip Security／MATCHなどチップ輸出規制を束ねたS.6088は、上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し議会を通過した。あとは大統領署名のみで、送付日は未公表、署名期限は送付から日曜を除く10日、拒否権の覆しは第119議会終了の2027年1月3日までである。",
+      "upside": "拒否権行使や不成立となれば、規制強化の先送りで半導体株の不確実性が後退しS&P500が支えられやすい。",
+      "downside": "署名されれば対中チップ輸出のライセンス要件と位置検証義務が法制化され、NVDA/AMD/AVGO等の半導体株が売られS&P500が押されやすい。",
+      "swing": "署名・拒否のいずれかが確定するまでは未確定枠として扱い、成立した場合は施行日程を該当日マスへ移す。",
+      "sourceUrl": "https://wallstreetoutlook.com/news/house-passes-chip-export-control-bill-sending-it-to-trump",
+      "sourceName": "Wall Street Outlook"
     }
   ],
   "events": [
