@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -24,7 +24,7 @@
       "shortName": "チップ無効化規則",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。ラトニック商務長官は12月17日の上院銀行委証言で、中国へ流用されたチップを無効化するソフトウェアの搭載をチップメーカーに義務付ける規則を策定中とし、「数週間内」の公表見通しを示した。12月22日時点でも連邦官報への掲載は確認できない。",
+      "consensus": "未発表。ラトニック商務長官は12月17日の上院銀行委証言で、中国へ流用されたチップを無効化するソフトウェアの搭載をチップメーカーに義務付ける規則を策定中とし、「数週間内」の公表見通しを示した。12月23日の連邦官報（Vol.91 No.245）にも掲載は確認できない。",
       "upside": "規則の対象範囲が限定的で対応コストが小さいと分かれば、半導体株の不確実性後退でS&P500が支えられやすい。",
       "downside": "対象が広く対中対応コストや誤判定リスクが大きい内容となれば、半導体株が売られS&P500が押されやすい。",
       "swing": "連邦官報への掲載で対象範囲と施行日が確定するまでは、方向に乗らず公表を確認する。",
@@ -32,32 +32,18 @@
       "sourceName": "Reuters"
     },
     {
-      "id": "us-china-trade-truce-expiry-2027-01-10",
-      "window": "2027年1月10日期限（延長条件未公表）",
-      "name": "米中貿易休戦の期限と延長交渉",
-      "shortName": "米中貿易休戦期限",
-      "confirmed": false,
-      "category": "politics",
-      "consensus": "未発表。米中貿易休戦は2027年1月10日に期限を迎え、中国商務部は12月17日に延長に向けて作業すると表明したが、延長の期間と条件は公表されていない。12月22日には同部がS.6088への報復措置を警告し、延長交渉を難しくする要因になっている。",
-      "upside": "期限前に延長が正式に決まれば、関税・希土類規制への懸念が後退しS&P500が支えられやすい。",
-      "downside": "延長がまとまらず期限を迎えれば、関税引き上げや希土類規制の再開懸念でS&P500が売られやすい。",
-      "swing": "延長の正式発表があるまでは期限をバイナリーイベントとして扱い、持越は期限前に区切る。",
-      "sourceUrl": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
-      "sourceName": "Nikkei Asia"
-    },
-    {
       "id": "export-controls-modernization-act-s6088-signing",
-      "window": "署名日未定（送付日未公表、期限は送付から日曜除く10日）",
+      "window": "2027年1月1日期限（12月21日に大統領へ送付、署名・拒否・無署名成立のいずれか）",
       "name": "Export Controls Modernization Act of 2026（S.6088）の大統領署名",
       "shortName": "S.6088署名待ち",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。AI OVERWATCH／Chip Security／MATCHなどチップ輸出規制を束ねたS.6088は、上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し、登録法案（ENR）が12月22日にgovinfoへ掲載された。大統領への送付日とホワイトハウスの署名方針は同日時点で公表されておらず、中国商務部は報復措置を警告し、ASMLも中国向け保守への影響を懸念した。",
+      "consensus": "未発表。S.6088は上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し、同日に大統領へ送付された（議会記録）。トランプ大統領は12月22日のWSJインタビューで署名すれば米チップ産業と対中関係を損なうと批判し、署名可否を問われ「様子を見る」と述べ、12月23日時点で署名も拒否もしていない。期限の2027年1月1日までに何もなければ、上院が休会中も短時間の会期を開くため無署名で成立する。",
       "upside": "拒否権行使や不成立となれば、規制強化の先送りで半導体株の不確実性が後退しS&P500が支えられやすい。",
       "downside": "署名されれば対中チップ輸出のライセンス要件と位置検証義務が法制化され、中国の報復措置への懸念も重なってNVDA/AMD/AVGO等の半導体株が売られS&P500が押されやすい。",
-      "swing": "送付日が公表されれば署名期限（送付から日曜を除く10日）が確定するため、署名・拒否とあわせて確認する。成立した場合は施行日程を該当日マスへ移す。",
-      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
-      "sourceName": "govinfo（S.6088登録法案）"
+      "swing": "期限は2027年1月1日に確定したため、署名・拒否・無署名成立のいずれになるかを確認する。成立した場合は施行日程を該当日マスへ移す。",
+      "sourceUrl": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "sourceName": "Reuters"
     }
   ],
   "events": [
@@ -390,12 +376,28 @@
       "name": "米国 PCEデフレーター",
       "shortName": "PCE",
       "category": "macro",
-      "consensus": "市場予想はコアPCEが前年同月比3.3%増（Reuters調査、12月18日公表）で、10月分の3.3%増と同水準である。BEAは11月分の個人所得・支出（PCE含む）を12月23日8:30（東部時間）に公表する予定で、同日同時刻に第3四半期GDP確定値も公表される。",
+      "consensus": "BEAが12月23日に公表した11月分は、総合PCE価格指数が前月比0.1%増・前年同月比3.8%増、コアが前月比0.2%増・前年同月比3.4%増だった。市場予想（Reuters調査）はコア前年同月比3.3%増で、実績は予想を上回り10月分の3.3%増から加速した。個人所得は前月比0.3%増、個人消費支出は同0.4%増だった。",
       "upside": "物価の伸びが予想を下回ると、利下げ期待でS&P500が買われやすい。",
       "downside": "物価の伸びが予想を上回ると、利下げ後退の懸念でS&P500が売られやすい。",
       "swing": "コアの伸びが鈍化しているかを、総合と切り分けて見る。",
-      "sourceUrl": "https://www.bea.gov/news/schedule",
+      "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "sourceName": "U.S. Bureau of Economic Analysis (BEA)"
+    },
+    {
+      "id": "us-china-trade-truce-extension-2026-12-23",
+      "jstDate": "2026-12-24",
+      "jstTime": null,
+      "usMarketDate": "2026-12-23",
+      "etTime": null,
+      "name": "米中貿易休戦の6か月延長発表",
+      "shortName": "米中休戦延長",
+      "category": "politics",
+      "consensus": "ベッセント財務長官とグリアUSTR代表は12月23日、2027年1月10日に期限を迎える予定だった米中貿易休戦（釜山合意）を6か月延長し、2027年7月10日までとすることで中国と合意したと発表した。関税・希土類規制を巡る1月の期限バイナリーは回避された。",
+      "upside": "延長が正式に決まったことで関税引き上げや希土類規制再開への懸念が後退し、S&P500が支えられやすい。",
+      "downside": "S.6088の署名などチップ輸出規制側の動きが別途進めば、中国の報復措置への懸念が半導体株を押さえやすい。",
+      "swing": "次の期限は2027年7月10日で、当面はS.6088の署名可否と中国の反応を切り分けて見る。",
+      "sourceUrl": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "sourceName": "Reuters"
     },
     {
       "id": "christmas-2026",
