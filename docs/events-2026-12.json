@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -38,12 +38,12 @@
       "shortName": "S.6088署名待ち",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。S.6088は上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し、同日に大統領へ送付された（議会記録）。トランプ大統領は12月22日のWSJインタビューで署名すれば米チップ産業と対中関係を損なうと批判し、署名可否を問われ「様子を見る」と述べ、12月23日時点で署名も拒否もしていない。期限の2027年1月1日までに何もなければ、上院が休会中も短時間の会期を開くため無署名で成立する。",
+      "consensus": "未発表。S.6088は上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し、同日に大統領へ送付された（議会記録）。トランプ大統領は12月24日、署名する意向を示し拒否権行使を否定したが、署名日は未定で同日時点では未署名である。中国外務省は同日、成立すれば対抗措置を取ると警告した。期限の2027年1月1日までに何もなければ無署名で成立する。",
       "upside": "拒否権行使や不成立となれば、規制強化の先送りで半導体株の不確実性が後退しS&P500が支えられやすい。",
       "downside": "署名されれば対中チップ輸出のライセンス要件と位置検証義務が法制化され、中国の報復措置への懸念も重なってNVDA/AMD/AVGO等の半導体株が売られS&P500が押されやすい。",
       "swing": "期限は2027年1月1日に確定したため、署名・拒否・無署名成立のいずれになるかを確認する。成立した場合は施行日程を該当日マスへ移す。",
-      "sourceUrl": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-      "sourceName": "Reuters"
+      "sourceUrl": "https://tradewar.com/news/trump-china-chip-export-controls/",
+      "sourceName": "TradeWar（NBC News報道の引用）"
     }
   ],
   "events": [

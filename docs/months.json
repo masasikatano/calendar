@@ -6,5 +6,9 @@
   {
     "month": "2026-12",
     "file": "events-2026-12.json"
+  },
+  {
+    "month": "2027-01",
+    "file": "events-2027-01.json"
   }
 ]
