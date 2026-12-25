@@ -80,6 +80,38 @@
       "sourceName": "日本取引所グループ（営業時間・休業日一覧）"
     },
     {
+      "id": "booker-nvidia-reply-deadline-2027-01-03",
+      "jstDate": "2027-01-03",
+      "jstTime": null,
+      "usMarketDate": "2027-01-03",
+      "etTime": null,
+      "name": "Booker上院議員のNVIDIA質問状回答期限",
+      "shortName": "Booker質問状期限",
+      "category": "politics",
+      "consensus": "未発表。Booker上院議員はNVIDIA取締役会へ17問の回答期限を2027年1月3日と設定した（12月18日公表）。政権側と誰が何を話したか、トランプ大統領が何を伝えたか、NVIDIA側の約束が対象である。",
+      "upside": "回答で政権との関係への疑念が晴れれば、NVDAと半導体株の不確実性が後退しやすい。",
+      "downside": "回答が新たな調査・規制の材料になれば、NVDAを中心に半導体センチメントが悪化しS&P500が押されやすい。",
+      "swing": "期限は日曜のため、実際の材料化は週明けの報道と寄り付きで確認する。",
+      "sourceUrl": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "sourceName": "Booker上院議員事務所"
+    },
+    {
+      "id": "120th-congress-convenes-2027-01-03",
+      "jstDate": "2027-01-04",
+      "jstTime": "02:00",
+      "usMarketDate": "2027-01-03",
+      "etTime": "12:00",
+      "name": "第120議会の招集",
+      "shortName": "第120議会招集",
+      "category": "politics",
+      "consensus": "未発表。民主党が上下両院を制する第120議会が1月3日12:00 ETに招集され、下院議長選出と規則採択が行われる。",
+      "upside": "分割政府の立法方針が穏当なら、政策不確実性の後退でS&P500全体が支えられやすい。",
+      "downside": "チップ輸出規制など規制強化の方向が強まれば、半導体株を中心にS&P500が押されやすい。",
+      "swing": "招集そのものより、議長選出と初期の立法・規制方針で持越判断を確認する。",
+      "sourceUrl": "https://foundrypublicaffairs.com/resources/120th-congress/",
+      "sourceName": "Foundry Public Affairs"
+    },
+    {
       "id": "ant-lockup-release-2027-01-05",
       "jstDate": "2027-01-05",
       "jstTime": "23:30",
@@ -110,6 +142,22 @@
       "swing": "50近辺での予想差に注目し、価格と雇用の内訳をあわせて見る。",
       "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
       "sourceName": "Institute for Supply Management"
+    },
+    {
+      "id": "ces-2027-nvidia-session-2027-01-05",
+      "jstDate": "2027-01-06",
+      "jstTime": "05:00",
+      "usMarketDate": "2027-01-05",
+      "etTime": "15:00",
+      "name": "CES 2027／NVIDIA関連セッション",
+      "shortName": "CES・NVDAセッション",
+      "category": "market",
+      "consensus": "未発表。CES 2027でフアン氏のメディア・アナリスト向けセッションが1月5日12:00 PTと報じられ、NVDAの投資家向けQ&Aは1月6日に予定されている。",
+      "upside": "新製品やAI需要への強い発言が出れば、NVDAと半導体株が買われS&P500が支えられやすい。",
+      "downside": "需要や供給への慎重な発言が出れば、半導体株の失望売りでS&P500が押されやすい。",
+      "swing": "ANTロックアップ解除とISM製造業が重なる週のため、発言内容と出来高を合わせて確認する。",
+      "sourceUrl": "https://grantbishop.com/answers/when-do-big-tech-companies-report-earnings-january-february-2027",
+      "sourceName": "Grant Bishop"
     },
     {
       "id": "ism-services-2027-01",
