@@ -462,6 +462,22 @@
       "swing": "文言より、公開後の米国債利回りが当日終値まで動いたかを見る。",
       "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-December.htm",
       "sourceName": "連邦準備制度（2026年12月カレンダー）"
+    },
+    {
+      "id": "raskin-doj-fbi-briefing-deadline-2026-12-30",
+      "jstDate": "2026-12-31",
+      "jstTime": "07:00",
+      "usMarketDate": "2026-12-30",
+      "etTime": "17:00",
+      "name": "Raskin下院議員のDOJ/FBIブリーフィング日程調整期限",
+      "shortName": "Raskin調整期限",
+      "category": "politics",
+      "consensus": "未発表。Raskin下院議員は、NVIDIAとフアンCEOが捜査対象でない理由の説明と、DOJ国家安全保障部・FBI防諜部トップの記録付き面談を求め、日程調整期限を12月30日17:00 ETとした。",
+      "upside": "捜査対象でないことが明確になれば、NVDAの規制・捜査リスク評価が後退し半導体株が支えられやすい。",
+      "downside": "対応が曖昧なままなら、NVDAの不確実性が残り指数寄与の大きい同社経由でS&P500が押されやすい。",
+      "swing": "FOMC議事要旨（12/30 14:00 ET）と同日のため、材料の切り分けに注意する。",
+      "sourceUrl": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-16-raskin-to-blanche-doj-patel-fbi-re-nvidia.pdf",
+      "sourceName": "下院司法委員会（民主党）"
     }
   ]
 }

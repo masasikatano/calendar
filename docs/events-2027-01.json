@@ -128,6 +128,22 @@
       "sourceName": "Anthropic 目論見書（SEC S-1/A No.3）"
     },
     {
+      "id": "ustr-section301-comments-deadline-2027-01-05",
+      "jstDate": "2027-01-05",
+      "jstTime": null,
+      "usMarketDate": "2027-01-05",
+      "etTime": null,
+      "name": "USTR 301条「構造的過剰生産能力」書面意見・公聴会出席申請期限",
+      "shortName": "301条意見期限",
+      "category": "politics",
+      "consensus": "未発表。中国・EU・日本・台湾・韓国など14経済圏への追加関税提案（上限15〜35%、中国は原則20%・代替40%）に対する書面意見と公聴会出席申請の期限である。",
+      "upside": "企業・業界団体の反対意見が広がり最終税率の引き下げが見えれば、輸入コスト懸念が後退しS&P500が支えられやすい。",
+      "downside": "提案どおりの税率が固まる見通しになれば、輸入コストに敏感な構成銘柄を中心にS&P500が押されやすい。",
+      "swing": "提出内容そのものより、USTRが税率・対象品目をどう扱うかの報道で持越判断を確認する。",
+      "sourceUrl": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/ChinaFRN.pdf",
+      "sourceName": "USTR（連邦官報通知）"
+    },
+    {
       "id": "ism-manufacturing-2027-01",
       "jstDate": "2027-01-06",
       "jstTime": "00:00",
@@ -318,6 +334,22 @@
       "swing": "解除は売却可能化であって売却そのものではないため、実際の売り圧力は出来高と引け方で確認する。",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
       "sourceName": "Anthropic 目論見書（SEC S-1/A No.3）"
+    },
+    {
+      "id": "ustr-section301-hearing-2027-01-25",
+      "jstDate": "2027-01-26",
+      "jstTime": "00:00",
+      "usMarketDate": "2027-01-25",
+      "etTime": "10:00",
+      "name": "USTR 301条「構造的過剰生産能力」公聴会開始",
+      "shortName": "301条公聴会",
+      "category": "politics",
+      "consensus": "未発表。14経済圏への追加関税提案に関する公聴会がITCで始まる（継続開催あり）。",
+      "upside": "証言で対象品目の縮小や税率緩和の方向が見えれば、半導体・自動車・小売など輸入依存セクターが買い戻されやすい。",
+      "downside": "代替税率など強硬な扱いが見えれば、輸入依存セクターを中心にS&P500が押されやすい。",
+      "swing": "FOMC（1/27）と同週のため、証言内容と金利の動きを合わせて確認する。",
+      "sourceUrl": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/ChinaFRN.pdf",
+      "sourceName": "USTR（連邦官報通知）"
     },
     {
       "id": "fomc-2027-01",
