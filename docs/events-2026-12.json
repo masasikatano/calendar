@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-28",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -33,17 +33,17 @@
     },
     {
       "id": "export-controls-modernization-act-s6088-signing",
-      "window": "2027年1月1日期限（12月21日に大統領へ送付、署名・拒否・無署名成立のいずれか）",
-      "name": "Export Controls Modernization Act of 2026（S.6088）の大統領署名",
-      "shortName": "S.6088署名待ち",
+      "window": "2027年1月1日に無署名成立見通し（12月21日に大統領へ送付）",
+      "name": "Export Controls Modernization Act of 2026（S.6088）の無署名成立見通し",
+      "shortName": "S.6088無署名成立",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。S.6088は上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し、同日に大統領へ送付された。トランプ大統領は12月24日に署名意向を示し拒否権行使を否定したが、12月25日午後時点でも署名の発表はない。中国商務部は12月25日、成立すれば「必ず断固として反制する」とし、具体的な措置は示さなかった。期限の2027年1月1日までに何もなければ無署名で成立する。",
-      "upside": "拒否権行使や不成立となれば、規制強化の先送りで半導体株の不確実性が後退しS&P500が支えられやすい。",
-      "downside": "署名されれば対中チップ輸出のライセンス要件と位置検証義務が法制化され、中国の報復措置への懸念も重なってNVDA/AMD/AVGO等の半導体株が売られS&P500が押されやすい。",
-      "swing": "期限は2027年1月1日に確定したため、署名・拒否・無署名成立のいずれになるかを確認する。成立した場合は施行日程を該当日マスへ移す。",
-      "sourceUrl": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
-      "sourceName": "Reuters（Channel News Asia掲載）"
+      "consensus": "未発表。S.6088は上院が12月20日に全会一致同意、下院が12月21日に331対0で可決し、同日に大統領へ送付された。トランプ大統領は12月24日に署名意向を示したが、12月27日に「署名しない。ただし法案は進める」と表明し、署名も拒否もしない方針に転じた。APは2027年1月1日に無署名で成立する見通しと報じている。中国商務部は12月25日、成立すれば「必ず断固として反制する」と表明済みである。",
+      "upside": "成立自体は既定路線となったため、施行日程や運用が穏当なら半導体株の不確実性が後退しS&P500が支えられやすい。",
+      "downside": "成立が前提となり、中国の反制措置への懸念も重なってNVDA/AMD/AVGO等の半導体株が売られS&P500が押されやすい。",
+      "swing": "2027年1月1日の無署名成立を確認したら、施行日程を該当日マスへ移す。中国側の反制の具体策も合わせて確認する。",
+      "sourceUrl": "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+      "sourceName": "AP（WVLT掲載）"
     }
   ],
   "events": [
