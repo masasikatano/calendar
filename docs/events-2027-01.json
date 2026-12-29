@@ -224,6 +224,38 @@
       "sourceName": "連邦官報（BIS規則）"
     },
     {
+      "id": "ustr-section301-china-exclusions-expiry-2027-01-09",
+      "jstDate": "2027-01-10",
+      "jstTime": "13:59",
+      "usMarketDate": "2027-01-09",
+      "etTime": "23:59",
+      "name": "USTR 301条対中178品目の除外期限",
+      "shortName": "301条除外期限",
+      "category": "politics",
+      "consensus": "未発表。対中301条追加関税の現行178品目除外（太陽光製造装置14品目含む）の期限が1月9日23:59 ETに到来する。再延長がなければ1月10日入港分から通常税率（多くは25%）に戻る。米中休戦の延長後もこの期限は据え置かれている。",
+      "upside": "再延長されれば輸入コスト懸念が後退し、輸入依存セクターを中心にS&P500が支えられやすい。",
+      "downside": "失効すれば輸入依存セクター・太陽光関連のコスト増懸念でS&P500が押されやすい。",
+      "swing": "同日にBIS Affiliates Rule停止期限と中国の希土類等規制停止期限も重なるため、週末を跨ぐ保有は3件分の期限リスクを合わせて確認する。",
+      "sourceUrl": "https://public-inspection.federalregister.gov/2026-22925.pdf",
+      "sourceName": "USTR（連邦官報通知）"
+    },
+    {
+      "id": "china-rare-earth-controls-suspension-expiry-2027-01-10",
+      "jstDate": "2027-01-10",
+      "jstTime": null,
+      "usMarketDate": "2027-01-10",
+      "etTime": null,
+      "name": "中国の希土類等広範規制の停止期限",
+      "shortName": "希土類規制停止期限",
+      "category": "politics",
+      "consensus": "未発表。2025年10月の希土類・電池材料・超硬材料等の6公告の停止期限が1月10日に到来する（商務部・税関総署公告2026年第58号）。商務部は休戦延長に伴う通知が続くとしているが、現行公告の期限は1月10日のままである。S.6088への反制の最初の具体化ポイントになり得る。",
+      "upside": "通常どおり再延長されれば、半導体株の安心材料となりS&P500が支えられやすい。",
+      "downside": "停止が途切れれば半導体・自動車・防衛の供給網懸念でS&P500が押されやすい。",
+      "swing": "同日にBIS Affiliates Rule停止期限とUSTR 301条除外期限も重なるため、週末を跨ぐ保有は3件分の期限リスクを合わせて確認する。",
+      "sourceUrl": "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_49ee4b8ac7f14aa892b9e66c14f7a328.html",
+      "sourceName": "中国商務部・税関総署"
+    },
+    {
       "id": "jpx-holiday-2027-01-11",
       "jstDate": "2027-01-11",
       "jstTime": null,
@@ -350,6 +382,22 @@
       "swing": "FOMC（1/27）と同週のため、証言内容と金利の動きを合わせて確認する。",
       "sourceUrl": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/ChinaFRN.pdf",
       "sourceName": "USTR（連邦官報通知）"
+    },
+    {
+      "id": "china-gallium-germanium-antimony-suspension-expiry-2027-01-27",
+      "jstDate": "2027-01-27",
+      "jstTime": null,
+      "usMarketDate": "2027-01-27",
+      "etTime": null,
+      "name": "中国の対米ガリウム・ゲルマニウム・アンチモン等規制の停止期限",
+      "shortName": "対米材料規制停止期限",
+      "category": "politics",
+      "consensus": "未発表。対米輸出で原則不許可としていた条項（商務部公告2024年第46号第二款）の停止期限が1月27日に到来する（公告2026年第59号）。FOMC・Mag7決算週と重なる。",
+      "upside": "再延長されれば半導体材料の供給懸念が後退し、決算週の半導体株が支えられやすい。",
+      "downside": "規制が再開すれば半導体材料の供給懸念が決算週に重なり、半導体株経由でS&P500が押されやすい。",
+      "swing": "FOMCとMag7決算が重なる週のため、材料の切り分けに注意する。",
+      "sourceUrl": "http://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html",
+      "sourceName": "中国商務部"
     },
     {
       "id": "fomc-2027-01",
