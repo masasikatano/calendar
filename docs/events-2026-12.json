@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-31",
   "timezone": "Asia/Tokyo",
   "month": "2026-12",
   "unconfirmed": [
@@ -456,12 +456,12 @@
       "name": "FOMC 議事要旨（12月8–9日会合）",
       "shortName": "FOMC議事要旨",
       "category": "macro",
-      "consensus": "未発表。連邦準備制度の12月カレンダーでは、12月8–9日会合の議事要旨は12月30日14:00（東部時間）に公開される。",
-      "upside": "声明より緩和寄りの記述が多ければ、公開後の時間帯にS&P500が買われやすい。",
-      "downside": "インフレ警戒が声明より強ければ、金利上昇で午後の取引が売られやすい。",
-      "swing": "文言より、公開後の米国債利回りが当日終値まで動いたかを見る。",
-      "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-      "sourceName": "連邦準備制度（2026年12月カレンダー）"
+      "consensus": "議事要旨は12月30日14:00（東部時間）に公開された。ほぼ全ての参加者が、基準見通しのもとでは政策金利のさらなる引き上げが適切になる可能性が高いと判断し、過半数は2%目標へのインフレ低下の進展が停滞したと評価した。",
+      "upside": "追加利上げの見通し自体は12月のSEPで示されていたため、想定の範囲内と受け止められればS&P500の売りは限られやすい。",
+      "downside": "利上げ継続が改めて確認され、金利高止まりへの警戒からS&P500が押されやすい。",
+      "swing": "次回1月26–27日会合での追加利上げ観測と、公開後の米国債利回りの動きを見る。",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "sourceName": "連邦準備制度（FOMC議事要旨）"
     },
     {
       "id": "raskin-doj-fbi-briefing-deadline-2026-12-30",
