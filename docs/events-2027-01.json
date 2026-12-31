@@ -58,6 +58,20 @@
       "swing": "1月1日は米国休場のため反応は1月4日寄り付き。S.6088無署名成立やTesla納車台数と重なる年始の材料として合わせて確認する。",
       "sourceUrl": "https://www.peacocktariffconsulting.com/auto-tariff-eve-2/",
       "sourceName": "Peacock Tariff Consulting"
+    },
+    {
+      "id": "sanders-help-ai-ceo-testimony-request",
+      "window": "開催日未設定（12月29日書簡で証言要請）",
+      "name": "Sanders上院議員の上院HELP委員会 AI CEO証言要請",
+      "shortName": "AI CEO証言要請",
+      "confirmed": false,
+      "category": "politics",
+      "consensus": "未発表。Sanders上院議員は12月29日の書簡で、AnthropicのAmodei、AlphabetのPichai、MetaのZuckerberg、OpenAIのAltman、SpaceXのMusk、MicrosoftのNadellaの6名に、規制なきAIの脅威について上院HELP委員会での証言を求めた。開催日は未設定である。",
+      "upside": "証言が規制強化への警戒を和らげる内容なら、Mag7を中心に大型テック株が支えられやすい。",
+      "downside": "AI規制を巡る議会圧力が強まれば、MSFTを含むMag7の大半が対象となるためS&P500が押されやすい。",
+      "swing": "日付が確定したら該当日マスへ移す。下院エネルギー・商業委員会のAI CEO公聴会（2027年2月9日）と合わせて確認する。",
+      "sourceUrl": "https://www.help.senate.gov/dem/newsroom/press/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee",
+      "sourceName": "上院HELP委員会（民主党）"
     }
   ],
   "events": [
