@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "timezone": "Asia/Tokyo",
   "month": "2027-01",
   "unconfirmed": [
@@ -47,17 +47,17 @@
     },
     {
       "id": "canada-tariff-50pct-deadline-2027-01-01",
-      "window": "2027年1月1日期限（実施のための大統領令・布告・連邦官報通知は12月30日朝時点で未公表）",
-      "name": "カナダ製自動車・部品・鉄鋼への関税50%への引き上げ期限",
-      "shortName": "カナダ関税50%期限",
+      "window": "商務省の連邦官報通知から1週間以内に発効（発効日は通知で指定）",
+      "name": "カナダ製乗用車・中核自動車部品への関税35%への引き上げ",
+      "shortName": "カナダ関税35%",
       "confirmed": false,
       "category": "politics",
-      "consensus": "未発表。トランプ大統領は2026年8月24日に「1月1日に50%へ引き上げる」と表明したが、12月30日朝時点でも実施のための大統領令・布告・連邦官報通知は公表されておらず、法的根拠のない期限のままである。現行は232条25%（USMCA適合部品は免除）。",
-      "upside": "延期・撤回されれば不確実性が後退し、自動車・部品・鉄鋼株が買い戻されやすい。",
-      "downside": "実際に発動すればGM等の自動車・部品・鉄鋼株にコスト増懸念が広がり、S&P500の重しになりやすい。",
-      "swing": "1月1日は米国休場のため反応は1月4日寄り付き。S.6088無署名成立やTesla納車台数と重なる年始の材料として合わせて確認する。",
-      "sourceUrl": "https://www.peacocktariffconsulting.com/auto-tariff-eve-2/",
-      "sourceName": "Peacock Tariff Consulting"
+      "consensus": "未発表。トランプ大統領は12月31日に大統領布告へ署名し、カナダ製乗用車の232条関税を25%から35%へ引き上げ、カナダ製中核自動車部品にも35%を課すとした。USMCA適合品は非米国コンテンツ分にのみ課税される。発効は商務省の連邦官報通知で指定される日（通知公表から1週間以内）で、1月1日に50%へ引き上げる当初表明とは異なる内容になった。",
+      "upside": "50%ではなく35%にとどまったことで、自動車・部品株の最悪シナリオが後退し買い戻されやすい。",
+      "downside": "25%からの引き上げ自体は確定したため、GM等の自動車・部品株にコスト増懸念が広がり、S&P500の重しになりやすい。",
+      "swing": "署名は12月31日引け後で1月1日は米国休場のため、反応は1月4日寄り付き。連邦官報通知と発効日の確定を確認する。",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+      "sourceName": "ホワイトハウス（大統領布告）"
     },
     {
       "id": "sanders-help-ai-ceo-testimony-request",
@@ -120,7 +120,7 @@
       "consensus": "会社集計コンセンサス（12月29日付、Tesla IR）はQ4納車台数28件平均481,871台、中央値484,831台、エネルギー貯蔵16.8GWh。発表日は会社未発表で、四半期終了2日目発表のパターンから1月2日頃と推定する。",
       "upside": "納車台数が平均・中央値を上回ればTesla株が買われ、Mag7経由でS&P500が支えられやすい。",
       "downside": "下回ればTesla株の失望売りがS&P500にも波及しやすい。",
-      "swing": "週末発表のため反応は1月4日寄り付き。S.6088無署名成立やカナダ関税期限と重なる年始の材料として合わせて確認する。",
+      "swing": "週末発表のため反応は1月4日寄り付き。S.6088無署名成立やカナダ自動車関税35%布告と重なる年始の材料として合わせて確認する。",
       "sourceUrl": "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
       "sourceName": "Tesla IR（会社集計コンセンサス）"
     },
