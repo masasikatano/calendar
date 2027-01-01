@@ -108,6 +108,22 @@
       "sourceName": "日本取引所グループ（営業時間・休業日一覧）"
     },
     {
+      "id": "copper-section232-tariff-2027-01-01",
+      "jstDate": "2027-01-01",
+      "jstTime": null,
+      "usMarketDate": "2027-01-01",
+      "etTime": null,
+      "name": "精製銅への232条関税15%発効",
+      "shortName": "銅関税15%発効",
+      "category": "politics",
+      "consensus": "未発表。精製銅（銅合金含む）輸入への15%追加関税が1月1日に発効する（12月30日署名、2028年1月1日に30%へ引き上げ）。商務省は今後数週間で銅派生品の追加対象を提案する予定である。",
+      "upside": "国内銅生産者（FCX等）には価格支持となり、銅関連株が買われやすい。",
+      "downside": "電線・電力設備・AIインフラなど下流製造業には投入コスト増となり、S&P500の重しになりやすい。",
+      "swing": "1月1日は米国休場のため反応は1月4日寄り付き。12月31日に銅鉱山株が急伸し一部織り込み済みのため、派生品の追加対象提案と合わせて確認する。",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+      "sourceName": "ホワイトハウス"
+    },
+    {
       "id": "tsla-deliveries-2026q4",
       "jstDate": "2027-01-02",
       "jstTime": null,
